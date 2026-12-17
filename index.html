@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zetao Cai — Embodied AI and robotic manipulation researcher.">
+  <meta name="description" content="Zetao Cai — Ph.D. student at CUHK studying how egocentric data can improve robotic manipulation.">
   <meta name="author" content="Zetao Cai">
   <meta name="theme-color" content="#ffffff">
   <title>Zetao Cai</title>
@@ -14,33 +14,41 @@
 
 <body id="top">
   <div class="reading-progress" aria-hidden="true"><span></span></div>
-  <nav class="section-nav" aria-label="Page sections">
-    <a href="#about" aria-current="location">About</a>
-    <a href="#news">News</a>
-    <a href="#publications">Publications</a>
-    <a href="#honors">Beyond research</a>
-  </nav>
+  <div class="masthead">
+    <a class="brand" href="#top" aria-label="HealorCai home">
+      <svg viewBox="0 0 32 28" aria-hidden="true" shape-rendering="crispEdges">
+        <path fill="#f08a38" d="M14 0h4v4h-4z"/>
+        <path fill="currentColor" d="M15 4h2v3h9v3h3v4h3v7h-3v3h-3v3H6v-3H3v-3H0v-7h3v-4h3V7h9z"/>
+        <path fill="white" d="M7 12h18v10H7z"/>
+        <path fill="currentColor" d="M10 14h3v5h-3zm9 0h3v5h-3z"/>
+      </svg>
+      <span>HealorCai</span>
+    </a>
+    <nav class="section-nav" aria-label="Page sections">
+      <a href="#about" aria-current="location">About</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#honors">Honors</a>
+    </nav>
+  </div>
   <main class="page">
     <header class="intro" id="about">
+      <div class="portrait-wrap">
+        <a href="images/myphoto.jpeg" aria-label="View full-size profile photo">
+          <img class="portrait" width="873" height="1240" src="images/myphoto.jpeg" alt="Portrait of Zetao Cai">
+        </a>
+      </div>
       <div class="intro-copy">
-        <h1>Zetao Cai <span class="chinese-name" lang="zh">（蔡泽涛）</span></h1>
-        <p class="greeting">Hi there! <span aria-hidden="true">👋</span></p>
+        <h1>Zetao Cai <span class="chinese-name" lang="zh">蔡泽涛</span></h1>
         <p>
-          I am a second-year Ph.D. student at <a href="https://mmlab.ie.cuhk.edu.hk/">MMLab@CUHK</a>,
-          advised by <a href="http://dahua.site/">Prof. Dahua Lin</a>. My research focuses on
-          <strong>Robotic Manipulation</strong>, particularly <strong>World Action Model</strong>
-          and <strong>Dexterous Manipulation</strong>.
+          I’m a second-year Ph.D. student at <a href="https://mmlab.ie.cuhk.edu.hk/">MMLab, CUHK</a>,
+          advised by <a href="http://dahua.site/">Prof. Dahua Lin</a>.
         </p>
         <p>
-          Before joining CUHK, I received my bachelor's degree in Automation from the
-          <a href="http://www.cse.zju.edu.cn/">College of Control Science and Engineering</a>
-          at <a href="https://www.zju.edu.cn/">Zhejiang University</a>, where I was also a member of
-          ACEE (Advanced Honor Class of Engineering Education) at Chu Kochen Honors College.
-          During my undergraduate studies, I worked as a research intern at
-          <a href="https://github.com/Sage-PhysicalAI">Sage PhysicalAI</a>, working closely with
-          <a href="https://oceanpang.github.io/">Dr. Jiangmiao Pang</a>,
-          <a href="https://zeng-jia.github.io/">Dr. Jia Zeng</a>, and
-          <a href="https://eveneveno.github.io/lnxu/">Dr. Linning Xu</a>.
+          My research focuses on <strong>robotic manipulation</strong>. Currently, I study how to use
+          <strong>egocentric data</strong> to generate data in simulation and
+          make robotic manipulation models more steerable.
         </p>
         <nav class="social-links" aria-label="Profile links">
           <a href="mailto:ztcai@link.cuhk.edu.hk"><svg class="social-icon pixel-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h18v14H3zM3 7h2v2h3v2h3v2h2v-2h3V9h3V7h2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Email</span></a>
@@ -50,20 +58,14 @@
         </nav>
         <p class="copy-status" role="status" aria-live="polite"></p>
       </div>
-
-      <div class="portrait-wrap">
-        <a href="images/myphoto.jpeg" aria-label="View full-size profile photo">
-          <img class="portrait" src="images/myphoto.jpeg" alt="Portrait of Zetao Cai">
-        </a>
-      </div>
     </header>
 
     <section id="news" aria-labelledby="news-heading">
       <h2 id="news-heading">News</h2>
       <div class="news-list">
         <ul>
-          <li><time datetime="2026-03">[2026.03]</time> <span aria-hidden="true">🎉</span> InternData-A1 was accepted by CVPR 2026!</li>
-          <li><time datetime="2025-04">[2025.04]</time> <span aria-hidden="true">🎉</span> One paper (PPI) was accepted by RSS 2025!</li>
+          <li><time datetime="2026-03">[2026.03]</time> <span><span aria-hidden="true">🎉</span> <strong>InternData-A1</strong> was accepted at CVPR 2026!</span></li>
+          <li><time datetime="2025-04">[2025.04]</time> <span><span aria-hidden="true">🎉</span> <strong>PPI</strong> was accepted at RSS 2025!</span></li>
         </ul>
       </div>
     </section>
@@ -159,6 +161,54 @@
         </div>
       </article>
       <p class="note">* Equal contribution. <sup>†</sup> Corresponding author.</p>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <div class="experience-grid">
+        <div>
+          <h3>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-2v7"/></svg>
+            Education
+          </h3>
+          <ul>
+            <li>
+              <h4>The Chinese University of Hong Kong</h4>
+              <p>Ph.D. student · <a href="https://mmlab.ie.cuhk.edu.hk/">MMLab</a></p>
+              <p class="date"><time datetime="2025-08">2025.08</time> – Present</p>
+              <p>Advised by <a href="http://dahua.site/">Prof. Dahua Lin</a></p>
+            </li>
+            <li>
+              <h4><a href="https://www.zju.edu.cn/">Zhejiang University</a></h4>
+              <p>Bachelor’s degree in Automation</p>
+              <p class="date"><time datetime="2021-09">2021.09</time> – <time datetime="2025-07">2025.07</time></p>
+              <p><a href="http://www.cse.zju.edu.cn/">College of Control Science and Engineering</a></p>
+              <p>Minor in Advanced Honor Class of Engineering Education (ACEE), Chu Kochen Honors College</p>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V4h8v3M2 12q10 4 20 0m-10 1v3"/></svg>
+            Internships
+          </h3>
+          <ul>
+            <li>
+              <h4>Tencent Robotics X</h4>
+              <p>Research Intern</p>
+              <p class="date"><time datetime="2026-11">2026.11</time> – Present</p>
+            </li>
+            <li>
+              <h4><a href="https://github.com/Sage-PhysicalAI">Sage PhysicalAI</a></h4>
+              <p>Research Intern</p>
+              <p class="date"><time datetime="2024-07">2024.07</time> – <time datetime="2026-10">2026.10</time></p>
+              <p>Worked with <a href="https://oceanpang.github.io/">Dr. Jiangmiao Pang</a>,
+                <a href="https://zeng-jia.github.io/">Dr. Jia Zeng</a>, and
+                <a href="https://eveneveno.github.io/lnxu/">Dr. Linning Xu</a>.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <section id="honors" aria-labelledby="awards-heading">
